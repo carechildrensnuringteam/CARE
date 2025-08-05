@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARE - Childrens Nursing Team</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+        header {
+            background: linear-gradient(to right, limegreen, #007bff);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #007bff;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+            display: block;
+        }
+        nav a:hover {
+            background: limegreen;
+        }
+        section {
+            padding: 3rem 1rem;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+        .qr-codes {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .qr-codes div {
+            text-align: center;
+        }
+        footer {
+            background: #007bff;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+        img.qr {
+            width: 180px;
+            height: 180px;
+        }
+        @media(max-width:600px){
+            .qr-codes {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CARE - Childrens Nursing Team</h1>
+        <p>Förbättra vård och livskvalitet för barn och ungdomar i låg- och medelinkomstländer</p>
+    </header>
+    <nav>
+        <a href="#om-oss">Om oss</a>
+        <a href="#evenemang">Evenemang</a>
+        <a href="#medlem">Bli medlem / Donera</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <section id="om-oss">
+        <h2>Om oss</h2>
+        <p>Syftet med CARE är att skapa kunskapsutbyte mellan vårdpersonal genom att identifiera risker
+        och implementera omvårdnadsåtgärder för att förbättra vård och livskvalitet för barn och ungdomar
+        i låg- och medelinkomstländer.</p>
+    </section>
+
+    <section id="evenemang">
+        <h2>Evenemang</h2>
+        <p>Här kan ni lägga till information om kommande aktiviteter och event.</p>
+    </section>
+
+    <section id="medlem">
+        <h2>Bli medlem eller donera</h2>
+        <p>Medlemsavgiften är <strong>150 kr/år</strong>. Du kan betala via Swish eller Bankgiro.</p>
+        <div class="qr-codes">
+            <div>
+                <h3>Medlemsavgift</h3>
+                <img src="membership_qr.png" alt="Swish QR Medlemsavgift" class="qr"><br>
+                <p>Swish: 123 055 88 09</p>
+            </div>
+            <div>
+                <h3>Donation</h3>
+                <img src="donation_qr.png" alt="Swish QR Donation" class="qr"><br>
+                <p>Swish: 123 055 88 09</p>
+            </div>
+        </div>
+        <p>Bankgiro: 8327-9834765399-3</p>
+    </section>
+
+    <section id="kontakt">
+        <h2>Kontakt</h2>
+        <p>Har du frågor? Kontakta oss via e-post: <a href="mailto:carechildrensnursingsteam@regionstockholm.se">
+        carechildrensnursingsteam@regionstockholm.se</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CARE - Childrens Nursing Team</p>
+    </footer>
+</body>
+</html>
